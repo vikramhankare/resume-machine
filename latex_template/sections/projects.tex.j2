@@ -1,0 +1,18 @@
+\section*{PROJECTS}
+
+<% for proj in projects %>
+\resumeProject
+{\color{subHeadingColor}\textbf{<< proj.name | tex >>} \hfill {\normalfont\small (<< proj.tech | tex >>)}}
+{}
+
+\begin{itemize}
+<% for bullet in proj.bullets %>
+\item << bullet | tex >>
+<% endfor %>
+\end{itemize}
+<% if not loop.last %>
+\resumeProjectDivider
+<% endif %>
+<% endfor %>
+
+\resumeDivider

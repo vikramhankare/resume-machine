@@ -1,0 +1,55 @@
+{
+  "profile_name": "Data & Backend Engineer",
+  "headline": "Data & Backend Engineer | Python, Data Pipelines, REST APIs, SQL & AWS",
+  "skills": [
+    {"category": "Languages & Concurrency", "items": "Python, SQL, Java, JavaScript, TypeScript, Multithreading"},
+    {"category": "Data & APIs", "items": "Web Scraping (BeautifulSoup, Requests), ETL Pipelines, REST APIs, Third-Party API Integrations, JSON, CSV, Data Cleaning & Validation, NLP, Scikit-learn, NumPy, Apache Kafka"},
+    {"category": "Databases & Storage", "items": "PostgreSQL, MySQL, SQLite, MongoDB, Redis, AWS S3, Amazon RDS"},
+    {"category": "Cloud, OS & DevOps", "items": "AWS (EC2, S3, Elastic Beanstalk, CloudWatch), Docker, Linux, Git, GitHub, GitHub Actions (CI/CD), Postman"},
+    {"category": "Web & Backend", "items": "HTML5, CSS3, Spring Boot, Node.js, Express.js, JWT Authentication, Automated Testing (JUnit)"}
+  ],
+  "experience": [
+    {
+      "company": "Dell Technologies",
+      "role": "Software Developer 2",
+      "dates": "Aug 2023 -- Sept 2024 (1.1 yrs)",
+      "location": "Bengaluru",
+      "bullets": [
+        "Engineered and maintained 20+ production REST APIs (JSON, authentication workflows, token exchange) using Java and Spring Boot for Dell's enterprise Security & Trust platform, resolving production failures through systematic debugging, logging, and error handling.",
+        "Automated 25+ critical API workflows and 100+ unit/integration test cases using JUnit, strengthening data validation, catching regressions prior to release, and improving production pipeline reliability.",
+        "Designed and built a reusable Spring Boot proxy and validation service that enabled multiple engineering teams to test API integrations independently, reducing integration setup time and standardizing reusable components.",
+        "Enforced enterprise data governance and security standards—including encryption, access rules, and peer code reviews—while serving as Security Champion and Scrum Master across cross-functional engineering teams."
+      ]
+    }
+  ],
+  "projects": [
+    {
+      "name": "Web Data Acquisition & ETL Pipeline",
+      "tech": "Python | BeautifulSoup | Requests | SQLite | JSON | CSV",
+      "bullets": [
+        "Built a resilient Python web data acquisition pipeline using BeautifulSoup and Requests to extract paginated HTML data with automated exponential backoff retries, rate limiting, and structured logging.",
+        "Implemented a data quality layer performing URL-based deduplication, data normalization, and schema validation before persisting clean datasets to JSON, CSV, and an idempotent SQLite relational database."
+      ]
+    },
+    {
+      "name": "Optimized Document Clustering & NLP Data Pipeline - Mtech",
+      "tech": "Python | NLP | Scikit-learn | NumPy | TF-IDF | PCA",
+      "bullets": [
+        "Built an end-to-end Python data preprocessing and ingestion pipeline handling text cleaning, tokenization, stop-word removal, normalization, and feature extraction across five multi-source benchmark datasets (News20, Reuters, Doc50, Iris, Wine).",
+        "Engineered automated quality evaluation checks (Purity Index and Silhouette Score) to validate clustering accuracy and prevent data quality regressions across high-dimensional text datasets."
+      ]
+    },
+    {
+      "name": "CommerceSphere - Distributed Backend & API Integration",
+      "tech": "MySQL | AWS RDS & CloudWatch | Kafka | Redis | REST APIs",
+      "bullets": [
+        "Integrated third-party REST APIs (Razorpay & Stripe payment gateways) with secure authentication and MySQL (Amazon RDS) storage on AWS Elastic Beanstalk, implementing CloudWatch logging and performance monitoring.",
+        "Built an asynchronous, event-driven processing pipeline using Apache Kafka for decoupled background jobs and reduced data retrieval latency from 500 ms to 20 ms via Redis caching."
+      ]
+    }
+  ],
+  "achievements": [
+    "Solved 400+ Data Structures and Algorithms problems across LeetCode, CodeChef, and GeeksforGeeks; consistently participated in coding contests.",
+    "Mentored junior students in Java, DSA, OS, DBMS, and Computer Networks as a Teaching Assistant during M.Tech 2nd Year at NIT Calicut."
+  ]
+}

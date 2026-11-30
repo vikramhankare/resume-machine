@@ -1,0 +1,17 @@
+\section*{WORK EXPERIENCE}
+
+<% for exp in experience %>
+\resumeSubheading
+{\color{subHeadingColor}\textbf{<< exp.company | tex >>}}
+{\color{subHeadingColor}<< exp.dates | tex >>}
+{\color{subHeadingColor}<< exp.role | tex >>}
+{\color{subHeadingColor}<< exp.location | tex >>}
+
+\begin{itemize}
+<% for bullet in exp.bullets %>
+\item << bullet | tex >>
+<% endfor %>
+\end{itemize}
+<% endfor %>
+
+\resumeDivider

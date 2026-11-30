@@ -1,0 +1,9 @@
+streamlit
+
+google-genai
+
+jinja2
+
+requests
+
+python-dotenv

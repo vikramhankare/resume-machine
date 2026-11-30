@@ -1,0 +1,6 @@
+.env
+build/
+generated_resumes/
+tectonic.exe
+__pycache__/
+.venv/

@@ -1,0 +1,49 @@
+{
+  "profile_name": "Forward Deployed Engineer",
+  "headline": "Forward Deployed Engineer | Software & Solutions Engineering (Python • Java • REST APIs • Cloud)",
+  "skills": [
+    {"category": "Languages", "items": "Python, Java, JavaScript, TypeScript, SQL, C++"},
+    {"category": "APIs & Backend", "items": "REST APIs, JSON, HTTP Methods (GET, POST, PUT, DELETE), API Integrations, Spring Boot, Node.js, Express.js, Microservices"},
+    {"category": "AI & Data Tools", "items": "ChatGPT, Claude, Gemini, AI APIs, NLP, Scikit-learn, NumPy"},
+    {"category": "Databases", "items": "PostgreSQL, MySQL, MongoDB, Redis"},
+    {"category": "Cloud, OS & DevOps", "items": "AWS (EC2, S3, Elastic Beanstalk, RDS), Docker, Linux, Git, GitHub, GitHub Actions, Postman"},
+    {"category": "Core Competencies", "items": "Proof of Concepts (PoCs), Root Cause Analysis, Troubleshooting, Technical Documentation, Stakeholder Communication, Agile/Scrum"}
+  ],
+  "experience": [
+    {
+      "company": "Dell Technologies",
+      "role": "Software Developer 2",
+      "dates": "Aug 2023 -- Sept 2024 (1 year 1 month)",
+      "location": "Bengaluru",
+      "bullets": [
+        "Engineered and integrated 20+ RESTful APIs (JSON, HTTP GET/POST/PUT/DELETE) using Java and Spring Boot for Dell's enterprise Security & Trust platform, delivering new features while conducting root cause analysis and troubleshooting to resolve production issues.",
+        "Built a reusable Spring Boot proxy Proof of Concept (PoC) and internal integration service that enabled multiple engineering teams to independently validate API workflows, reducing integration setup time and accelerating production deployment.",
+        "Implemented enterprise security and system integrations including encryption, digital signatures, and token-based authentication workflows to ensure reliable communication across distributed enterprise systems.",
+        "Automated 25+ critical API workflows and 100+ JUnit test cases, improving system reliability, reducing manual regression effort, and ensuring smooth transitions into quarterly production releases.",
+        "Collaborated with technical and non-technical stakeholders to gather requirements, maintain an internal repository of technical documentation and best practices, and lead security assessments and sprint ceremonies."
+      ]
+    }
+  ],
+  "projects": [
+    {
+      "name": "Optimized Document Clustering - Mtech",
+      "tech": "Python | NLP | TF-IDF | PCA | K-Means | Black Hole Optimization | NumPy | Scikit-learn",
+      "bullets": [
+        "Designed and implemented a document clustering framework combining Modified K-Means with Multi-objective Black Hole Optimization (DC-MOHBHO) to improve clustering quality on high-dimensional text datasets.",
+        "Built an end-to-end NLP preprocessing pipeline incorporating tokenization, stop-word removal, TF-IDF vectorization, and PCA dimensionality reduction, outperforming K-Means++, PSO, and GA across five benchmark datasets (News20, Reuters, Doc50, Iris, Wine)."
+      ]
+    },
+    {
+      "name": "CommerceSphere - Backend",
+      "tech": "Spring Boot | MySQL | AWS | Spring Cloud | Hibernate | Redis | Razorpay and Stripe Payment Gateway | JUnit | Kafka",
+      "bullets": [
+        "Architected and deployed a microservices-based e-commerce application on AWS Elastic Beanstalk, integrating third-party REST APIs (Razorpay & Stripe payment gateways) and MySQL (Amazon RDS) for reliable data persistence.",
+        "Engineered an asynchronous event-driven email notification service using Apache Kafka and reduced API response latency from 500 ms to 20 ms via Redis caching."
+      ]
+    }
+  ],
+  "achievements": [
+    "Solved 400+ Data Structures and Algorithms problems across LeetCode, CodeChef, and GeeksforGeeks; consistently participated in coding contests.",
+    "Mentored junior students in Java, DSA, OS, DBMS, and Computer Networks as a Teaching Assistant during M.Tech 2nd Year at NIT Calicut."
+  ]
+}

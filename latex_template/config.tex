@@ -1,0 +1,308 @@
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+%%%%%%%%%%%%%%%%%%%%%%%% PACKAGES %%%%%%%%%%%%%%%%%%%%%%%%%%%%
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+
+\usepackage[empty]{fullpage}
+\usepackage{titlesec}
+\usepackage{enumitem}
+\usepackage{tabularx}
+\usepackage{array}
+\usepackage{xcolor}
+\usepackage{fontawesome5}
+
+\usepackage[T1]{fontenc}
+
+\usepackage{dashrule}
+
+% Fonts list
+
+% \usepackage{tgheros}
+% \renewcommand{\familydefault}{\sfdefault}
+
+% Good
+% \usepackage{charter}
+
+% \usepackage{newpxtext,newpxmath}
+
+% \usepackage{newtxtext,newtxmath}
+
+% \usepackage[scaled]{helvet}
+% \renewcommand{\familydefault}{\sfdefault}
+
+% \usepackage{sourcesanspro}
+
+% Good
+\usepackage[sfdefault,scale=0.90]{FiraSans}
+
+% \usepackage{libertinus}
+
+
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+%%%%%%%%%%%%%%%%%%%%%%% PAGE LAYOUT %%%%%%%%%%%%%%%%%%%%%%%%%%%
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+
+\pagestyle{empty}
+
+\addtolength{\oddsidemargin}{-0.45in}
+\addtolength{\evensidemargin}{-0.45in}
+\addtolength{\textwidth}{0.90in}
+
+\addtolength{\topmargin}{-0.95in}
+\addtolength{\textheight}{1.75in}
+
+\setlength{\parindent}{0pt}
+\setlength{\tabcolsep}{0pt}
+
+\raggedright
+
+
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+%%%%%%%%%%%%%%%%%%%%%%% THEME COLORS %%%%%%%%%%%%%%%%%%%%%%%%%
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+
+% ============================================================
+% Uncomment ONE color below.
+% Keep all others commented.
+% ============================================================
+
+% ResumeMate Blue (Default)
+\definecolor{porfolioGlobeColor}{RGB}{71,176,228}
+
+% ------------------------------------------------------------
+
+% Overleaf Green
+% \definecolor{mainResumeColor}{RGB}{71,167,106}
+
+% ------------------------------------------------------------
+
+% WhatsApp Green
+% \definecolor{mainResumeColor}{RGB}{37,211,102}
+
+% ------------------------------------------------------------
+
+% LeetCode Orange
+\definecolor{leetcodeColor}{RGB}{255,161,22}
+
+% ------------------------------------------------------------
+
+% LinkedIn Blue -- looking nice
+\definecolor{linkedInColor}{RGB}{10,102,194}
+
+% ------------------------------------------------------------
+
+% GitHub Dark (recommended instead of white)
+\definecolor{githubColor}{RGB}{36,41,46}
+
+% ------------------------------------------------------------
+
+% GitHub White (looks good only on dark backgrounds)
+% \definecolor{mainResumeColor}{RGB}{255,255,255}
+
+% ------------------------------------------------------------
+
+% Coffee Brown -- looks good
+\definecolor{subHeadingColor}{RGB}{111,78,55}
+
+% ------------------------------------------------------------
+
+% Latte Brown
+% \definecolor{mainResumeColor}{RGB}{166,123,91}
+
+% ------------------------------------------------------------
+
+% Creamy Coffee
+% \definecolor{mainResumeColor}{RGB}{196,164,132}
+
+% ------------------------------------------------------------
+
+% Mocha -- looks good
+% \definecolor{mainResumeColor}{RGB}{150,111,51}
+
+% ------------------------------------------------------------
+
+% Dark Forest Green -- need a bit darker
+% \definecolor{mainResumeColor}{RGB}{34,139,34}
+
+% ------------------------------------------------------------
+
+% Hunter Green
+\definecolor{mainResumeColor}{RGB}{53,94,59}
+
+% ------------------------------------------------------------
+
+% Emerald
+% \definecolor{mainResumeColor}{RGB}{46,125,50}
+
+% ------------------------------------------------------------
+
+% Royal Blue
+\definecolor{scalerColor}{RGB}{0,102,204}
+
+% ------------------------------------------------------------
+
+% Steel Blue
+% \definecolor{mainResumeColor}{RGB}{52,120,190}
+
+% ------------------------------------------------------------
+
+% Professional Navy
+% \definecolor{mainResumeColor}{RGB}{25,60,120}
+
+
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+%%%%%%%%%%%%%%%%%%%%%%%% HYPERLINKS %%%%%%%%%%%%%%%%%%%%%%%%%%%
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+
+\usepackage[
+    colorlinks=true,
+    urlcolor=mainResumeColor,
+    linkcolor=mainResumeColor,
+    citecolor=mainResumeColor
+]{hyperref}
+
+
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+%%%%%%%%%%%%%%%%%%%%%%% BULLET STYLE %%%%%%%%%%%%%%%%%%%%%%%%%%
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+
+\renewcommand\labelitemi{$\bullet$}
+
+\setlist[itemize]{
+    leftmargin=18pt,
+    itemsep=0.3pt,
+    topsep=0.5pt,
+    parsep=0pt,
+    partopsep=0pt
+}
+
+
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+%%%%%%%%%%%%%%%%%%%%%%% SECTION STYLE %%%%%%%%%%%%%%%%%%%%%%%%%
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+
+\titleformat{\section}
+{
+    \Large
+    \bfseries
+    \color{mainResumeColor}
+}
+{}{0em}{}
+
+\titlespacing*{\section}
+{0pt}
+{7pt}
+{3pt}
+
+
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+%%%%%%%%%%%%%%%%%%%%%%% RESUME SPACING %%%%%%%%%%%%%%%%%%%%%%%
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+
+% Centralized vertical spacing controls.
+% Adjust these values here instead of individual section files.
+
+\newcommand{\resumeDividerBefore}{-5pt}
+\newcommand{\resumeDividerAfter}{-22pt}
+
+% Divider used between projects
+\newcommand{\resumeProjectDividerBefore}{-8pt}
+\newcommand{\resumeProjectDividerAfter}{-8pt}
+
+\newcommand{\resumeDivider}{
+    \vspace{\resumeDividerBefore}
+    {\color{mainResumeColor}\rule{\textwidth}{1pt}}
+    \vspace{\resumeDividerAfter}
+}
+
+\newcommand{\resumeProjectDivider}{
+    \vspace{\resumeProjectDividerBefore}
+    {\color{mainResumeColor}\hdashrule{\textwidth}{0.8pt}{1pt 2pt}}
+    \vspace{\resumeProjectDividerAfter}
+}
+
+
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+%%%%%%%%%%%%%%%%%%%%%%% USER VARIABLES %%%%%%%%%%%%%%%%%%%%%%%%%
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+
+% Edit ONLY this section while using the template.
+
+\newcommand{\resumeName}{Vikram Hankare}
+
+\newcommand{\resumeRole}
+{Backend Software Engineer | (Java • Spring Boot • REST APIs)}
+
+\newcommand{\resumeEmail}
+{vikramhankare19@gmail.com}
+
+\newcommand{\resumePhone}{+91 88798 15246}
+\newcommand{\resumePhoneLink}{tel:+918879815246}
+
+\newcommand{\resumeGithub}{https://github.com/vikramhankare}
+
+\newcommand{\resumeLinkedin}{https://linkedin.com/in/vikramhankare19}
+
+\newcommand{\resumeLeetcode}{https://leetcode.com/u/vksnhrdy/}
+
+\newcommand{\resumePortfolio}{https://vikramhankare.github.io/}
+
+\newcommand{\resumeScaler}{https://www.scaler.com/academy/profile/5644da6d199f}
+
+\newcommand{\resumeLocation}
+{India}
+
+
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+%%%%%%%%%%%%%%%%%%%%%%% CUSTOM COMMANDS %%%%%%%%%%%%%%%%%%%%%%%
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+
+\newcommand{\resumeSubheading}[4]
+{
+\vspace{-6pt}
+
+\begin{tabularx}{\textwidth}{Xr}
+\textbf{#1} & #2\\
+\textit{\small #3} & \textit{\small #4}
+\end{tabularx}
+
+\vspace{0pt}
+}
+
+\newcommand{\resumeProject}[2]
+{
+
+\vspace{-6pt}
+
+\begin{tabularx}{\textwidth}{Xr}
+\textbf{#1} & #2
+\end{tabularx}
+}
+
+\newcommand{\resumeSkill}[2]
+{
+\textbf{#1} #2
+
+\vspace{0pt}
+}
+
+\newcommand{\resumeEducation}[4]{
+
+\vspace{-2pt}
+
+    \noindent
+    \textbf{#1} \hfill \textit{#2}\\
+    {\small\textit{#3}} \hfill {\small\textit{#4}}
+}
+
+
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+%%%%%%%%%%%%%%%%%%%%%%%% PDF METADATA %%%%%%%%%%%%%%%%%%%%%%%%%
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+
+\hypersetup{
+    pdftitle={Resume},
+    pdfauthor={\resumeName},
+    pdfsubject={Professional Resume},
+    pdfcreator={LaTeX},
+    pdfproducer={Overleaf}
+}

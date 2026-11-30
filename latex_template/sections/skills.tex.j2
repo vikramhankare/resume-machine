@@ -1,0 +1,11 @@
+\section*{TECHNICAL SKILLS}
+
+\vspace{-4pt}
+
+<% for skill in skills %>
+\resumeSkill
+{\color{subHeadingColor}\textbf{<< skill.category | tex >>:}}
+{<< skill['items'] | tex >>}
+<% endfor %>
+
+\resumeDivider

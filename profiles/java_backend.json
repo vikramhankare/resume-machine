@@ -1,0 +1,58 @@
+{
+  "profile_name": "Java Backend Engineer",
+  "headline": "Backend Software Engineer | (Java • Spring Boot • REST APIs)",
+  "skills": [
+    {"category": "Languages", "items": "Java, Python, JavaScript, TypeScript, C++, SQL"},
+    {"category": "Frontend", "items": "React.js, HTML5, CSS3, TailwindCSS, Bootstrap"},
+    {"category": "Backend", "items": "Spring Boot, Spring MVC, Spring Security, Hibernate, JPA, Node.js, Express.js"},
+    {"category": "Databases", "items": "MySQL, PostgreSQL, MongoDB, Redis, Firebase"},
+    {"category": "Cloud & DevOps", "items": "Docker, AWS EC2, AWS S3, GitHub Actions, Render, Vercel"},
+    {"category": "Developer Tools", "items": "Git, GitHub, IntelliJ IDEA, VS Code, Maven, Postman"},
+    {"category": "Concepts", "items": "REST APIs, Microservices, OOP, Multithreading, JWT Authentication, Design Patterns"}
+  ],
+  "experience": [
+    {
+      "company": "Dell Technologies",
+      "role": "Software Developer 2",
+      "dates": "Aug 2023 -- Sept 2024 (1 year 1 month)",
+      "location": "Bengaluru",
+      "bullets": [
+        "Developed and enhanced 20+ secure REST APIs using Java, Spring Boot, and Spring MVC for Dell's Security & Trust platform, delivering new functionality while resolving production issues for enterprise applications.",
+        "Increased backend test coverage by developing 100+ JUnit test cases and automating 25+ critical API workflows, reducing manual regression effort and improving release confidence for quarterly deployments.",
+        "Implemented enterprise security features including encryption, digital signatures, secure token exchange, and authentication workflows, strengthening secure communication between distributed backend services.",
+        "Designed and developed a reusable Spring Boot proxy service that enabled multiple engineering teams to independently validate APIs, reducing integration setup time and accelerating cross-team testing.",
+        "Served as the team's Security Champion and Scrum Master, leading quarterly security assessments, sprint ceremonies, peer code reviews, and secure development initiatives across the Security & Trust organization."
+      ]
+    }
+  ],
+  "projects": [
+    {
+      "name": "Optimized Document Clustering - Mtech",
+      "tech": "Python | NLP | TF-IDF | PCA | K-Means | Black Hole Optimization | NumPy | Scikit-learn",
+      "bullets": [
+        "Designed and implemented a novel document clustering framework combining Modified K-Means with Multi-objective Black Hole Optimization (DC-MOHBHO) to improve clustering quality for high-dimensional text datasets.",
+        "Built a complete NLP preprocessing pipeline incorporating tokenization, stop-word removal, TF-IDF vectorization, and PCA-based dimensionality reduction to generate optimized feature representations.",
+        "Enhanced the traditional K-Means algorithm using MaxMin centroid initialization, cosine similarity, and adaptive cluster selection based on the average of the Elbow Method and Silhouette Score.",
+        "Formulated a multi-objective fitness function that simultaneously optimized Purity Index and Silhouette Score, enabling the Black Hole Optimization algorithm to search for high-quality clustering solutions.",
+        "Evaluated the proposed model on five benchmark datasets including News20, Reuters, Doc50, Iris, and Wine, demonstrating consistent improvements over conventional K-Means and multiple metaheuristic clustering approaches.",
+        "Achieved superior clustering performance across benchmark datasets by outperforming K-Means++, PSO, GA, and Firefly-based clustering techniques in both external (Purity) and internal (Silhouette) evaluation metrics."
+      ]
+    },
+    {
+      "name": "CommerceSphere - Backend",
+      "tech": "Spring Boot | MySQL | AWS | Spring Cloud | Hibernate | Redis | Razorpay and Stripe Payment Gateway | JUnit | Kafka",
+      "bullets": [
+        "Architected and developed a scalable microservices-based E-Commerce platform with secure authentication, authorization, product catalog, payment gateway integration, service discovery, and notification services.",
+        "Deployed and managed the platform on AWS Elastic Beanstalk, integrating Amazon RDS for reliable data persistence and CloudWatch for application logging and performance monitoring.",
+        "Engineered an event-driven email notification service using Apache Kafka, enabling asynchronous communication and improving scalability across distributed services.",
+        "Reduced API response latency from approximately 500 ms to 20 ms by implementing Redis-based caching for high-frequency static data, significantly improving application performance."
+      ]
+    }
+  ],
+  "achievements": [
+    "Solved 400+ Data Structures and Algorithms problems across LeetCode, CodeChef and GeeksforGeeks.",
+    "Consistently participated in programming contests on Leetcode and CodeChef.",
+    "Mentored junior students in Java, DSA, OS, DBMS and CN in Mtech 2nd Year as Teaching Assistant in NIT Calicut.",
+    "Built and deployed multiple full-stack and backend projects using modern development practices."
+  ]
+}
