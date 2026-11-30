@@ -4,6 +4,14 @@ A local Streamlit tool that tailors a modular LaTeX resume to a specific job des
 
 I built this because tailoring resumes by hand—copying JD details, rewording bullets, fixing LaTeX syntax in Overleaf, and keeping track of which version went where—was eating up way too much time during active job applications.
 
+## Screenshots
+
+### Main Interface & Base Profile Loader
+![Main Interface](screenshots/dashboard.png)
+
+### Multi-Iteration ATS Scoreboard, Remarks & Live PDF Preview
+![ATS Results and PDF Preview](screenshots/ats_results.png)
+
 ## How It Works
 
 1. **Pick a starting profile & JD:** Load your base resume profiles from `profiles/*.json` and provide the job description (text, image, or PDF, depending on the model/provider).
